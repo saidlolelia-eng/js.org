@@ -975,6 +975,7 @@ var cnames_active = {
   "dreamlo": "jmheartley.github.io/dreamlo.js",
   "dressed": "cname.vercel-dns.com", // noCF
   "dreygur": "dreygur.github.io",
+  "drobe": "saidlolelia-eng.github.io/drobe",
   "drop": "dt-is-not-available.github.io/drop",
   "dropoutlab": "dropoutlab-dev.github.io/create-dropoutlab",
   "drr": "xyligan-gp.github.io/discord-reactions-roles",
